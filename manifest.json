@@ -1,7 +1,7 @@
 {
   "name": "Ova Birlik",
   "short_name": "Ova Birlik",
-  "description": "Ova Birlik Kooperatifi: Birecik’te 214 üretici ailenin fıstık, zeytin, bal, pekmez ve buğdayı. Mevsim takvimi, üyelik ve toplu satış. Demo site; içerik kurgusaldır.",
+  "description": "Ova Birlik Kooperatifi: Birecik’te 214 üretici ailenin fıstık, zeytin, bal, pekmez ve buğdayı. Mevsim takvimi, üyelik ve toplu satış.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
